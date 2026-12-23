@@ -30,7 +30,7 @@
 <table>
   <tr>
     <td align="center" width="50%"><a href="https://github.com/dienelycuesta/Supermarket"><img src="https://raw.githubusercontent.com/dienelycuesta/Supermarket/main/docs/tienda.jpg" alt="SuperMarket" width="380"><br><b>SuperMarket</b></a><br>Online store and management system · PHP, MySQL</td>
-    <td align="center" width="50%"><a href="https://dienelycuesta.github.io/Proyeto_Pasantia/"><img src="https://raw.githubusercontent.com/dienelycuesta/Proyeto_Pasantia/main/docs/inicio.jpg" alt="Manos de Esperanza" width="380"><br><b>Manos de Esperanza</b></a><br>Donation page demo · HTML, CSS, JavaScript</td>
+    <td align="center" width="50%"><a href="https://dienelycuesta.github.io/manos-de-esperanza/"><img src="https://raw.githubusercontent.com/dienelycuesta/manos-de-esperanza/main/docs/inicio.jpg" alt="Manos de Esperanza" width="380"><br><b>Manos de Esperanza</b></a><br>Donation page demo · HTML, CSS, JavaScript</td>
   </tr>
 </table>
 
@@ -81,5 +81,8 @@
 </div> -->
 
 <p align="center">
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg" alt="Snake Game" width="65%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.svg">
+    <img src="assets/snake-light.svg" alt="Snake eating the name Dienely" width="70%">
+  </picture>
 </p>
