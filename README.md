@@ -34,31 +34,34 @@
   </tr>
 </table>
 
-<p>
-  🎮 Play my games:
+<h2>
+  🎮 Play my games
+</h2>
+
+<h3>
   <a href="https://dienelycuesta.github.io/Juego-Flappy-Bird/">Flappy Bird</a> ·
   <a href="https://dienelycuesta.github.io/Juego-Jumping-Cube/">Jumping Cube</a> ·
   <a href="https://dienelycuesta.github.io/Juego-Pac-Man/">Pac-Man in Spanish</a>
-</p>
+</h3>
 
-<h2>
+<h3>
   🛠 Skills
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25px">
-</h2>
+  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="20px">
+</h3>
 
 <p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,cs,cpp,java,py,js,css,html,dotnet,mysql,bootstrap" />
+    <img src="https://skillicons.dev/icons?i=php,cs,cpp,java,py,js,css,html,dotnet,mysql,bootstrap" height="34" />
   </a>
 </p>
 
-<h2>
+<h3>
   🧰 Tools
-</h2>
+</h3>
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,docker,wordpress,figma,ps,xd,idea,visualstudio,vscode,postman" />
+    <img src="https://skillicons.dev/icons?i=git,github,docker,wordpress,figma,ps,xd,idea,visualstudio,vscode,postman" height="34" />
   </a>
 </p>
 
@@ -67,10 +70,10 @@
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
-<h2>
+<h3>
   Fun Corner 🎮
-  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25px">
-</h2>
+  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="20px">
+</h3>
 
 <!-- <div align="center">
   <h3>Spotify Playing 🎧</h3>
@@ -78,5 +81,5 @@
 </div> -->
 
 <p align="center">
-  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg" alt="Snake Game"/>
+  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg" alt="Snake Game" width="65%"/>
 </p>
