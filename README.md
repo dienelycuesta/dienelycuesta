@@ -29,7 +29,7 @@
 
 <table>
   <tr>
-    <td align="center" width="50%"><a href="https://github.com/dienelycuesta/Supermarket"><img src="https://raw.githubusercontent.com/dienelycuesta/Supermarket/main/docs/vista-previa.gif" alt="SuperMarket" width="380"><br><b>SuperMarket</b></a><br>Online store and management system · PHP, MySQL</td>
+    <td align="center" width="50%"><a href="https://github.com/dienelycuesta/Supermarket"><img src="https://raw.githubusercontent.com/dienelycuesta/Supermarket/main/docs/tienda.jpg" alt="SuperMarket" width="380"><br><b>SuperMarket</b></a><br>Online store and management system · PHP, MySQL</td>
     <td align="center" width="50%"><a href="https://dienelycuesta.github.io/Proyeto_Pasantia/"><img src="https://raw.githubusercontent.com/dienelycuesta/Proyeto_Pasantia/main/docs/inicio.jpg" alt="Manos de Esperanza" width="380"><br><b>Manos de Esperanza</b></a><br>Donation page demo · HTML, CSS, JavaScript</td>
   </tr>
 </table>
@@ -64,11 +64,6 @@
 
 <br>
 
-<p align="center">
-  <img width="250" src="https://github.com/HsiangNianian/HsiangNianian/blob/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph">
-</p>
-
-<br>
 
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
