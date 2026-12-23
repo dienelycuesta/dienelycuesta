@@ -1,41 +1,87 @@
-# Hola, soy Dienely Cuesta 👋
+<h1 align="center">
+  Hi, I'm Dienely Cuesta
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25">
+</h1>
 
-Desarrolladora full stack de República Dominicana. Diseño la interfaz, programo el servidor y organizo la base de datos.
+<h3 align="center">Software Development 💻✨</h3>
 
-[LinkedIn](https://www.linkedin.com/in/dienely-meily-cuesta-frias-05b9ab245)
+<h2>
+  About Me
+  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32px">
+</h2>
 
-## Proyectos
+<img width="220px" align="right" alt="Coding Girl" src="https://i.pinimg.com/originals/3c/97/51/3c97517b2ec64f84953caa61007f9871.gif" />
 
-### [SuperMarket](https://github.com/dienelycuesta/Supermarket)
+<ul>
+  <li>🎓 Software Development student.</li>
+  <li>💻 Passionate about building useful websites and applications.</li>
+  <li>🎵 I enjoy listening to music and 🎮 playing video games.</li>
+  <li>✨ I love watching the stars.</li>
+  <li>🌱 Currently learning ASP.NET Core and SignalR.</li>
+</ul>
 
-Tienda en línea y sistema de gestión para un supermercado: ventas, inventario, compras y reportes. Hecho con PHP, MySQL y JavaScript.
+<br><br>
 
-<a href="https://github.com/dienelycuesta/Supermarket"><img src="https://raw.githubusercontent.com/dienelycuesta/Supermarket/main/docs/vista-previa.gif" alt="Vista previa de SuperMarket" width="640"></a>
+<h2>
+  🚀 My Projects
+  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25px">
+</h2>
 
-### [Manos de Esperanza](https://github.com/dienelycuesta/Proyeto_Pasantia)
+<table>
+  <tr>
+    <td align="center" width="50%"><a href="https://github.com/dienelycuesta/Supermarket"><img src="https://raw.githubusercontent.com/dienelycuesta/Supermarket/main/docs/vista-previa.gif" alt="SuperMarket" width="380"><br><b>SuperMarket</b></a><br>Online store and management system · PHP, MySQL</td>
+    <td align="center" width="50%"><a href="https://dienelycuesta.github.io/Proyeto_Pasantia/"><img src="https://raw.githubusercontent.com/dienelycuesta/Proyeto_Pasantia/main/docs/inicio.jpg" alt="Manos de Esperanza" width="380"><br><b>Manos de Esperanza</b></a><br>Donation page demo · HTML, CSS, JavaScript</td>
+  </tr>
+</table>
 
-Página de donaciones de demostración, con un formulario que revisa cada dato antes de aceptarlo. Hecha con HTML, CSS y JavaScript. [Ver en línea](https://dienelycuesta.github.io/Proyeto_Pasantia/)
+<p>
+  🎮 Play my games:
+  <a href="https://dienelycuesta.github.io/Juego-Flappy-Bird/">Flappy Bird</a> ·
+  <a href="https://dienelycuesta.github.io/Juego-Jumping-Cube/">Jumping Cube</a> ·
+  <a href="https://dienelycuesta.github.io/Juego-Pac-Man/">Pac-Man in Spanish</a>
+</p>
 
-<a href="https://dienelycuesta.github.io/Proyeto_Pasantia/"><img src="https://raw.githubusercontent.com/dienelycuesta/Proyeto_Pasantia/main/docs/inicio.jpg" alt="Portada de Manos de Esperanza" width="640"></a>
+<h2>
+  🛠 Skills
+  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25px">
+</h2>
 
-### Juegos de práctica
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,cs,cpp,java,py,js,css,html,dotnet,mysql,bootstrap" />
+  </a>
+</p>
 
-Toca una imagen para jugar.
+<h2>
+  🧰 Tools
+</h2>
 
-<table><tr>
-<td align="center"><a href="https://dienelycuesta.github.io/Juego-Flappy-Bird/"><img src="https://raw.githubusercontent.com/dienelycuesta/Juego-Flappy-Bird/main/docs/captura.jpg" alt="Flappy Bird" width="250"><br>Flappy Bird</a></td>
-<td align="center"><a href="https://dienelycuesta.github.io/Juego-Jumping-Cube/"><img src="https://raw.githubusercontent.com/dienelycuesta/Juego-Jumping-Cube/main/docs/captura.jpg" alt="Jumping Cube" width="250"><br>Jumping Cube</a></td>
-<td align="center"><a href="https://dienelycuesta.github.io/Juego-Pac-Man/"><img src="https://raw.githubusercontent.com/dienelycuesta/Juego-Pac-Man/main/docs/captura.jpg" alt="Pac-Man en español" width="250"><br>Pac-Man en español</a></td>
-</tr></table>
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=git,github,docker,wordpress,figma,ps,xd,idea,visualstudio,vscode,postman" />
+  </a>
+</p>
 
-## Con qué trabajo
+<br>
 
-**Lenguajes:** PHP, Python, Java, JavaScript, TypeScript, C#, Dart, SQL, HTML y CSS
+<p align="center">
+  <img width="250" src="https://github.com/HsiangNianian/HsiangNianian/blob/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph">
+</p>
 
-**Frameworks:** React, Laravel, Django, Flutter, Tailwind y Bootstrap
+<br>
 
-**Bases de datos:** MySQL, SQL Server y Firebase
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 
-**Herramientas:** Git, Docker, Figma, Postman, VS Code y Vercel
+<h2>
+  Fun Corner 🎮
+  <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="25px">
+</h2>
 
-🌱 Ahora estoy aprendiendo ASP.NET Core y SignalR.
+<!-- <div align="center">
+  <h3>Spotify Playing 🎧</h3>
+  <img src="https://novatorem.bgstatic.vercel.app/api/spotify" alt="Spotify Now Playing">
+</div> -->
+
+<p align="center">
+  <img src="https://github.com/7oSkaaa/7oSkaaa/blob/output/github-contribution-grid-snake.svg" alt="Snake Game"/>
+</p>
