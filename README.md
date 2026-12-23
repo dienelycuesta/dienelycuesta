@@ -13,7 +13,8 @@
 <img width="220px" align="right" alt="Coding Girl" src="https://i.pinimg.com/originals/3c/97/51/3c97517b2ec64f84953caa61007f9871.gif" />
 
 <ul>
-  <li>🎓 Software Development student.</li>
+  <li>🎓 Software Development Technologist, graduated from ITLA.</li>
+  <li>📚 Software Engineering student at UNICARIBE.</li>
   <li>💻 Passionate about building useful websites and applications.</li>
   <li>🎵 I enjoy listening to music and 🎮 playing video games.</li>
   <li>✨ I love watching the stars.</li>
