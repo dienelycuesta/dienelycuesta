@@ -34,7 +34,8 @@
     <td align="center" width="50%"><a href="https://dienelycuesta.github.io/manos-de-esperanza/"><img src="https://raw.githubusercontent.com/dienelycuesta/manos-de-esperanza/main/docs/inicio.jpg" alt="Manos de Esperanza" width="380"><br><b>Manos de Esperanza</b></a><br>Donation page demo · HTML, CSS, JavaScript</td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><a href="https://dienelycuesta.github.io/cuadre/"><img src="https://raw.githubusercontent.com/dienelycuesta/cuadre/main/docs/portada.jpg" alt="Cuadre" width="380"><br><b>Cuadre</b></a><br>E-invoicing system demo for Dominican businesses · React, TypeScript, Tailwind</td>
+    <td align="center" width="50%"><a href="https://dienelycuesta.github.io/cuadre/"><img src="https://raw.githubusercontent.com/dienelycuesta/cuadre/main/docs/portada.jpg" alt="Cuadre" width="380"><br><b>Cuadre</b></a><br>E-invoicing system demo for Dominican businesses · React, TypeScript, Tailwind</td>
+    <td align="center" width="50%"><a href="https://dienelycuesta.github.io/umbral-login/"><img src="https://raw.githubusercontent.com/dienelycuesta/umbral-login/main/docs/umbral.webp" alt="Umbral" width="380"><br><b>Umbral</b></a><br>Dynamic login design · React, TypeScript, WebGL, Express</td>
   </tr>
 </table>
 
