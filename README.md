@@ -20,7 +20,13 @@ Página de donaciones de demostración, con un formulario que revisa cada dato a
 
 ### Juegos de práctica
 
-[Flappy Bird](https://dienelycuesta.github.io/Juego-Flappy-Bird/) · [Jumping Cube](https://dienelycuesta.github.io/Juego-Jumping-Cube/) · [Pac-Man en español](https://dienelycuesta.github.io/Juego-Pac-Man/)
+Toca una imagen para jugar.
+
+<table><tr>
+<td align="center"><a href="https://dienelycuesta.github.io/Juego-Flappy-Bird/"><img src="https://raw.githubusercontent.com/dienelycuesta/Juego-Flappy-Bird/main/docs/captura.jpg" alt="Flappy Bird" width="250"><br>Flappy Bird</a></td>
+<td align="center"><a href="https://dienelycuesta.github.io/Juego-Jumping-Cube/"><img src="https://raw.githubusercontent.com/dienelycuesta/Juego-Jumping-Cube/main/docs/captura.jpg" alt="Jumping Cube" width="250"><br>Jumping Cube</a></td>
+<td align="center"><a href="https://dienelycuesta.github.io/Juego-Pac-Man/"><img src="https://raw.githubusercontent.com/dienelycuesta/Juego-Pac-Man/main/docs/captura.jpg" alt="Pac-Man en español" width="250"><br>Pac-Man en español</a></td>
+</tr></table>
 
 ## Con qué trabajo
 
